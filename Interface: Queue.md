@@ -1,5 +1,3 @@
-[semafy - v1.0.1](../README.md) / [Exports](../modules.md) / Queue
-
 # Interface: Queue<T\>
 
 ## Type parameters
@@ -14,20 +12,6 @@
 
   ↳ **Queue**
 
-## Table of contents
-
-### Properties
-
-- [size](queue.md#size)
-
-### Methods
-
-- [[Symbol.iterator]](queue.md#[symbol.iterator])
-- [clear](queue.md#clear)
-- [dequeue](queue.md#dequeue)
-- [enqueue](queue.md#enqueue)
-- [peek](queue.md#peek)
-
 ## Properties
 
 ### size
@@ -36,7 +20,7 @@
 
 The number of elements in this queue
 
-Defined in: [src/queue.ts:37](https://github.com/havelessbemore/semafy/blob/cb68e9f/src/queue.ts#L37)
+Defined in: [src/queue.ts:37](https://github.com/havelessbemore/semafy/blob/1cb00cc/src/queue.ts#L37)
 
 ## Methods
 
@@ -60,7 +44,7 @@ Removes all elements from this queue
 
 **Returns:** *void*
 
-Defined in: [src/queue.ts:13](https://github.com/havelessbemore/semafy/blob/cb68e9f/src/queue.ts#L13)
+Defined in: [src/queue.ts:13](https://github.com/havelessbemore/semafy/blob/1cb00cc/src/queue.ts#L13)
 
 ___
 
@@ -74,7 +58,7 @@ Retrieves and removes the head of this queue
 
 The value at the head of the queue or `null` if this queue is empty.
 
-Defined in: [src/queue.ts:19](https://github.com/havelessbemore/semafy/blob/cb68e9f/src/queue.ts#L19)
+Defined in: [src/queue.ts:19](https://github.com/havelessbemore/semafy/blob/1cb00cc/src/queue.ts#L19)
 
 ___
 
@@ -94,7 +78,7 @@ Inserts the specified value into this queue
 
 `true` upon success, otherwise `false`
 
-Defined in: [src/queue.ts:27](https://github.com/havelessbemore/semafy/blob/cb68e9f/src/queue.ts#L27)
+Defined in: [src/queue.ts:27](https://github.com/havelessbemore/semafy/blob/1cb00cc/src/queue.ts#L27)
 
 ___
 
@@ -108,4 +92,4 @@ Retrieves, but does not remove, the head of this queue
 
 The value at the head of the queue or `null` if this queue is empty.
 
-Defined in: [src/queue.ts:33](https://github.com/havelessbemore/semafy/blob/cb68e9f/src/queue.ts#L33)
+Defined in: [src/queue.ts:33](https://github.com/havelessbemore/semafy/blob/1cb00cc/src/queue.ts#L33)

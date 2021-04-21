@@ -1,5 +1,3 @@
-[semafy - v1.0.1](../README.md) / [Exports](../modules.md) / SemaphoreError
-
 # Class: SemaphoreError
 
 Indicates an error when a semaphore cannot be acquired.
@@ -14,29 +12,11 @@ This can be encountered when:
 
   ↳ **SemaphoreError**
 
-## Table of contents
-
-### Constructors
-
-- [constructor](semaphoreerror.md#constructor)
-
-### Properties
-
-- [message](semaphoreerror.md#message)
-- [name](semaphoreerror.md#name)
-- [stack](semaphoreerror.md#stack)
-- [prepareStackTrace](semaphoreerror.md#preparestacktrace)
-- [stackTraceLimit](semaphoreerror.md#stacktracelimit)
-
-### Methods
-
-- [captureStackTrace](semaphoreerror.md#capturestacktrace)
-
 ## Constructors
 
 ### constructor
 
-\+ **new SemaphoreError**(`msg?`: *string*): [*SemaphoreError*](semaphoreerror.md)
+\+ **new SemaphoreError**(`msg?`: *string*): [*SemaphoreError*](../wiki/Class:%20SemaphoreError)
 
 #### Parameters:
 
@@ -44,11 +24,11 @@ This can be encountered when:
 | :------ | :------ |
 | `msg?` | *string* |
 
-**Returns:** [*SemaphoreError*](semaphoreerror.md)
+**Returns:** [*SemaphoreError*](../wiki/Class:%20SemaphoreError)
 
 Overrides: Error.constructor
 
-Defined in: [src/semaphoreError.ts:8](https://github.com/havelessbemore/semafy/blob/cb68e9f/src/semaphoreError.ts#L8)
+Defined in: [src/semaphoreError.ts:8](https://github.com/havelessbemore/semafy/blob/1cb00cc/src/semaphoreError.ts#L8)
 
 ## Properties
 
