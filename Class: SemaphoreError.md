@@ -28,7 +28,7 @@ This can be encountered when:
 
 Overrides: Error.constructor
 
-Defined in: [src/semaphoreError.ts:8](https://github.com/havelessbemore/semafy/blob/ebaeb51/src/semaphoreError.ts#L8)
+Defined in: [src/semaphoreError.ts:8](https://github.com/havelessbemore/semafy/blob/88e1a4a/src/semaphoreError.ts#L8)
 
 ## Properties
 
