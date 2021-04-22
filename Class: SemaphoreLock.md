@@ -22,7 +22,7 @@ Usage imposes the following restrictions:
 
 **Returns:** [*SemaphoreLock*](../wiki/Class:%20SemaphoreLock)
 
-Defined in: [src/semaphoreLock.ts:20](https://github.com/havelessbemore/semafy/blob/88e1a4a/src/semaphoreLock.ts#L20)
+Defined in: [src/semaphoreLock.ts:20](https://github.com/havelessbemore/semafy/blob/c0263a3/src/semaphoreLock.ts#L20)
 
 ## Properties
 
@@ -32,7 +32,7 @@ Defined in: [src/semaphoreLock.ts:20](https://github.com/havelessbemore/semafy/b
 
 Whether or not the semaphore is acquired
 
-Defined in: [src/semaphoreLock.ts:16](https://github.com/havelessbemore/semafy/blob/88e1a4a/src/semaphoreLock.ts#L16)
+Defined in: [src/semaphoreLock.ts:16](https://github.com/havelessbemore/semafy/blob/c0263a3/src/semaphoreLock.ts#L16)
 
 ___
 
@@ -42,7 +42,7 @@ ___
 
 The semaphore being locked
 
-Defined in: [src/semaphoreLock.ts:20](https://github.com/havelessbemore/semafy/blob/88e1a4a/src/semaphoreLock.ts#L20)
+Defined in: [src/semaphoreLock.ts:20](https://github.com/havelessbemore/semafy/blob/c0263a3/src/semaphoreLock.ts#L20)
 
 ## Methods
 
@@ -54,7 +54,7 @@ Check if locked
 
 **Returns:** *boolean*
 
-Defined in: [src/semaphoreLock.ts:35](https://github.com/havelessbemore/semafy/blob/88e1a4a/src/semaphoreLock.ts#L35)
+Defined in: [src/semaphoreLock.ts:35](https://github.com/havelessbemore/semafy/blob/c0263a3/src/semaphoreLock.ts#L35)
 
 ___
 
@@ -66,4 +66,4 @@ If locked, then unlock
 
 **Returns:** *void*
 
-Defined in: [src/semaphoreLock.ts:42](https://github.com/havelessbemore/semafy/blob/88e1a4a/src/semaphoreLock.ts#L42)
+Defined in: [src/semaphoreLock.ts:42](https://github.com/havelessbemore/semafy/blob/c0263a3/src/semaphoreLock.ts#L42)

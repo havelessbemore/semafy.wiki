@@ -1,6 +1,5 @@
 ## [semafy - v1.0.4](../wiki/Home)
 
-- [Modules](../wiki/Modules)
 
 ### Classes
 

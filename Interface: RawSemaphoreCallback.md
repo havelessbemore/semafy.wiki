@@ -17,4 +17,4 @@ Defines the arguments to expect in a callback function passed to [RawSemaphore](
 
 **Returns:** *void*
 
-Defined in: [src/rawSemaphore.ts:10](https://github.com/havelessbemore/semafy/blob/88e1a4a/src/rawSemaphore.ts#L10)
+Defined in: [src/rawSemaphore.ts:10](https://github.com/havelessbemore/semafy/blob/c0263a3/src/rawSemaphore.ts#L10)
