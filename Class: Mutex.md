@@ -20,19 +20,19 @@ Has the same methods as [Semaphore](../wiki/Class:%20Semaphore)
 
 Overrides: [Semaphore](../wiki/Class:%20Semaphore)
 
-Defined in: [src/mutex.ts:8](https://github.com/havelessbemore/semafy/blob/fa57329/src/mutex.ts#L8)
+Defined in: [src/mutex.ts:8](https://github.com/havelessbemore/semafy/blob/f771a25/src/mutex.ts#L8)
 
 ## Properties
 
 ### semaphore
 
-• **semaphore**: [*RawSemaphore*](../wiki/Class:%20RawSemaphore)
+• `Protected` **semaphore**: [*RawSemaphore*](../wiki/Class:%20RawSemaphore)
 
 The underlying raw semaphore
 
 Inherited from: [Semaphore](../wiki/Class:%20Semaphore).[semaphore](../wiki/Class:%20Semaphore#semaphore)
 
-Defined in: [src/semaphore.ts:19](https://github.com/havelessbemore/semafy/blob/fa57329/src/semaphore.ts#L19)
+Defined in: [src/semaphore.ts:19](https://github.com/havelessbemore/semafy/blob/f771a25/src/semaphore.ts#L19)
 
 ## Accessors
 
@@ -44,7 +44,7 @@ The number of calls allowed to acquire the semaphore concurrently
 
 **Returns:** *number*
 
-Defined in: [src/semaphore.ts:63](https://github.com/havelessbemore/semafy/blob/fa57329/src/semaphore.ts#L63)
+Defined in: [src/semaphore.ts:63](https://github.com/havelessbemore/semafy/blob/f771a25/src/semaphore.ts#L63)
 
 ## Methods
 
@@ -58,7 +58,7 @@ Rejects all calls waiting for the semaphore. Rejected calls receive a [Semaphore
 
 Inherited from: [Semaphore](../wiki/Class:%20Semaphore)
 
-Defined in: [src/semaphore.ts:44](https://github.com/havelessbemore/semafy/blob/fa57329/src/semaphore.ts#L44)
+Defined in: [src/semaphore.ts:44](https://github.com/havelessbemore/semafy/blob/f771a25/src/semaphore.ts#L44)
 
 ___
 
@@ -75,7 +75,7 @@ Otherwise, returns `undefined`
 
 Inherited from: [Semaphore](../wiki/Class:%20Semaphore)
 
-Defined in: [src/semaphore.ts:54](https://github.com/havelessbemore/semafy/blob/fa57329/src/semaphore.ts#L54)
+Defined in: [src/semaphore.ts:54](https://github.com/havelessbemore/semafy/blob/f771a25/src/semaphore.ts#L54)
 
 ___
 
@@ -99,7 +99,7 @@ can be acquired or the call is rejected.
 
 Inherited from: [Semaphore](../wiki/Class:%20Semaphore)
 
-Defined in: [src/semaphore.ts:74](https://github.com/havelessbemore/semafy/blob/fa57329/src/semaphore.ts#L74)
+Defined in: [src/semaphore.ts:74](https://github.com/havelessbemore/semafy/blob/f771a25/src/semaphore.ts#L74)
 
 ▸ **wait**(`callback`: [*SemaphoreCallback*](../wiki/Interface:%20SemaphoreCallback)): *void*
 
@@ -119,7 +119,7 @@ can be acquired or the call is rejected.
 
 Inherited from: [Semaphore](../wiki/Class:%20Semaphore)
 
-Defined in: [src/semaphore.ts:84](https://github.com/havelessbemore/semafy/blob/fa57329/src/semaphore.ts#L84)
+Defined in: [src/semaphore.ts:84](https://github.com/havelessbemore/semafy/blob/f771a25/src/semaphore.ts#L84)
 
 ___
 
@@ -144,7 +144,7 @@ acquired, then the call is rejected.
 
 Inherited from: [Semaphore](../wiki/Class:%20Semaphore)
 
-Defined in: [src/semaphore.ts:108](https://github.com/havelessbemore/semafy/blob/fa57329/src/semaphore.ts#L108)
+Defined in: [src/semaphore.ts:108](https://github.com/havelessbemore/semafy/blob/f771a25/src/semaphore.ts#L108)
 
 ▸ **waitFor**(`ms`: *undefined* \| ``null`` \| *number*, `callback`: [*SemaphoreCallback*](../wiki/Interface:%20SemaphoreCallback)): *void*
 
@@ -165,4 +165,4 @@ acquired, then the call is rejected.
 
 Inherited from: [Semaphore](../wiki/Class:%20Semaphore)
 
-Defined in: [src/semaphore.ts:119](https://github.com/havelessbemore/semafy/blob/fa57329/src/semaphore.ts#L119)
+Defined in: [src/semaphore.ts:119](https://github.com/havelessbemore/semafy/blob/f771a25/src/semaphore.ts#L119)
