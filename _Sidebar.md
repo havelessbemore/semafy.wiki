@@ -1,4 +1,4 @@
-## [semafy - v1.0.1](../wiki/Home)
+## [semafy - v1.0.2](../wiki/Home)
 
 - [Modules](../wiki/Modules)
 

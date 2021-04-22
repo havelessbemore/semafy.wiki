@@ -22,7 +22,7 @@ Creates a semaphore object
 
 **Returns:** [*Semaphore*](../wiki/Class:%20Semaphore)
 
-Defined in: [src/semaphore.ts:19](https://github.com/havelessbemore/semafy/blob/1cb00cc/src/semaphore.ts#L19)
+Defined in: [src/semaphore.ts:19](https://github.com/havelessbemore/semafy/blob/fa57329/src/semaphore.ts#L19)
 
 \+ **new Semaphore**(`semaphore`: [*RawSemaphore*](../wiki/Class:%20RawSemaphore)): [*Semaphore*](../wiki/Class:%20Semaphore)
 
@@ -36,7 +36,7 @@ Creates a semaphore object
 
 **Returns:** [*Semaphore*](../wiki/Class:%20Semaphore)
 
-Defined in: [src/semaphore.ts:26](https://github.com/havelessbemore/semafy/blob/1cb00cc/src/semaphore.ts#L26)
+Defined in: [src/semaphore.ts:26](https://github.com/havelessbemore/semafy/blob/fa57329/src/semaphore.ts#L26)
 
 ## Properties
 
@@ -46,7 +46,7 @@ Defined in: [src/semaphore.ts:26](https://github.com/havelessbemore/semafy/blob/
 
 The underlying raw semaphore
 
-Defined in: [src/semaphore.ts:19](https://github.com/havelessbemore/semafy/blob/1cb00cc/src/semaphore.ts#L19)
+Defined in: [src/semaphore.ts:19](https://github.com/havelessbemore/semafy/blob/fa57329/src/semaphore.ts#L19)
 
 ## Accessors
 
@@ -58,7 +58,7 @@ The number of calls allowed to acquire the semaphore concurrently
 
 **Returns:** *number*
 
-Defined in: [src/semaphore.ts:63](https://github.com/havelessbemore/semafy/blob/1cb00cc/src/semaphore.ts#L63)
+Defined in: [src/semaphore.ts:63](https://github.com/havelessbemore/semafy/blob/fa57329/src/semaphore.ts#L63)
 
 ## Methods
 
@@ -70,7 +70,7 @@ Rejects all calls waiting for the semaphore. Rejected calls receive a [Semaphore
 
 **Returns:** *void*
 
-Defined in: [src/semaphore.ts:44](https://github.com/havelessbemore/semafy/blob/1cb00cc/src/semaphore.ts#L44)
+Defined in: [src/semaphore.ts:44](https://github.com/havelessbemore/semafy/blob/fa57329/src/semaphore.ts#L44)
 
 ___
 
@@ -85,7 +85,7 @@ Try to acquire the semaphore if immediately available.
 [SemaphoreLock](../wiki/Class:%20SemaphoreLock) and decrements the semaphore's [value](../wiki/Class:%20Semaphore#value) if the semaphore could be acquired.
 Otherwise, returns `undefined`
 
-Defined in: [src/semaphore.ts:54](https://github.com/havelessbemore/semafy/blob/1cb00cc/src/semaphore.ts#L54)
+Defined in: [src/semaphore.ts:54](https://github.com/havelessbemore/semafy/blob/fa57329/src/semaphore.ts#L54)
 
 ___
 
@@ -107,7 +107,7 @@ can be acquired or the call is rejected.
 
 **Returns:** *Promise*<[*SemaphoreLock*](../wiki/Class:%20SemaphoreLock)\>
 
-Defined in: [src/semaphore.ts:74](https://github.com/havelessbemore/semafy/blob/1cb00cc/src/semaphore.ts#L74)
+Defined in: [src/semaphore.ts:74](https://github.com/havelessbemore/semafy/blob/fa57329/src/semaphore.ts#L74)
 
 ▸ **wait**(`callback`: [*SemaphoreCallback*](../wiki/Interface:%20SemaphoreCallback)): *void*
 
@@ -125,7 +125,7 @@ can be acquired or the call is rejected.
 
 **Returns:** *void*
 
-Defined in: [src/semaphore.ts:84](https://github.com/havelessbemore/semafy/blob/1cb00cc/src/semaphore.ts#L84)
+Defined in: [src/semaphore.ts:84](https://github.com/havelessbemore/semafy/blob/fa57329/src/semaphore.ts#L84)
 
 ___
 
@@ -148,7 +148,7 @@ acquired, then the call is rejected.
 
 **Returns:** *Promise*<[*SemaphoreLock*](../wiki/Class:%20SemaphoreLock)\>
 
-Defined in: [src/semaphore.ts:108](https://github.com/havelessbemore/semafy/blob/1cb00cc/src/semaphore.ts#L108)
+Defined in: [src/semaphore.ts:108](https://github.com/havelessbemore/semafy/blob/fa57329/src/semaphore.ts#L108)
 
 ▸ **waitFor**(`ms`: *undefined* \| ``null`` \| *number*, `callback`: [*SemaphoreCallback*](../wiki/Interface:%20SemaphoreCallback)): *void*
 
@@ -167,4 +167,4 @@ acquired, then the call is rejected.
 
 **Returns:** *void*
 
-Defined in: [src/semaphore.ts:119](https://github.com/havelessbemore/semafy/blob/1cb00cc/src/semaphore.ts#L119)
+Defined in: [src/semaphore.ts:119](https://github.com/havelessbemore/semafy/blob/fa57329/src/semaphore.ts#L119)
