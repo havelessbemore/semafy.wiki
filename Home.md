@@ -12,23 +12,23 @@ npm install semafy
 
 ## API
 
-See [documentation](https://github.com/havelessbemore/semafy/wiki/Modules) for details. 
+See [docs/](../wiki/modules) for details ([wiki](https://github.com/havelessbemore/semafy/wiki/Modules) for the latest documentation)
 
 **TLDR;** This library provides:
-1. [Semaphore](https://github.com/havelessbemore/semafy/wiki/Class:%20Semaphore)  
-Acquisition returns a [SemaphoreLock](https://github.com/havelessbemore/semafy/wiki/Class:%20SemaphoreLock). This ensures that: 
+1. [Semaphore](../wiki/classes/semaphore)  
+Acquisition returns a [SemaphoreLock](../wiki/classes/semaphorelock). This ensures that: 
    <ol type="a">
       <li>Only a call that has acquired the semaphore (aka decremented its value) can release it (aka increment its value)</li>
       <li>A call can release the semaphore once at most</li>
    </ol>
 
-1. [Mutex](https://github.com/havelessbemore/semafy/wiki/Class:%20Mutex)  
-A convenience class for defining a binary [Semaphore](https://github.com/havelessbemore/semafy/wiki/Class:%20Semaphore). ```new Mutex()``` is functionally equivalent to ```new Semaphore(1)```.
+1. [Mutex](../wiki/classes/mutex)  
+A convenience class for defining a binary [Semaphore](../wiki/classes/semaphore). ```new Mutex()``` is functionally equivalent to ```new Semaphore(1)```.
 
-1. [RawSemaphore](https://github.com/havelessbemore/semafy/wiki/Class:%20RawSemaphore)  
-Similar to a [Semaphore](https://github.com/havelessbemore/semafy/wiki/Class:%20Semaphore) but without using [SemaphoreLocks](https://github.com/havelessbemore/semafy/wiki/Class:%20SemaphoreLock), so it does not have the same restrictions. Anything with a reference to the semaphore can:
+1. [RawSemaphore](../wiki/classes/rawsemaphore)  
+Similar to a [Semaphore](../wiki/classes/semaphore) but without using [SemaphoreLocks](../wiki/classes/semaphorelock), so it does not have the same restrictions. Anything with a reference to the semaphore can:
    <ol type="a">
-      <li>Increment it via <a href="https://github.com/havelessbemore/semafy/wiki/Class:%20RawSemaphore#post">post()</a>, regardless of if the semaphore was first acquired</li>
+      <li>Increment it via <a href="../wiki/classes/rawsemaphore#post">post()</a>, regardless of if the semaphore was first acquired</li>
       <li>Increment it multiple times</li>
       <li> Increment it above the initial value the semaphore was created with
    </ol>
