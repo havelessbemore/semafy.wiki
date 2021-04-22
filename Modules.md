@@ -1,4 +1,4 @@
-# semafy - v1.0.3
+# semafy - v1.0.4
 
 ## Table of contents
 
