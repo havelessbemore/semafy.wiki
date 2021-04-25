@@ -1,4 +1,4 @@
-## [semafy - v1.0.4](../wiki/Home)
+## [semafy - v1.0.5](../wiki/Home)
 
 
 ### Classes

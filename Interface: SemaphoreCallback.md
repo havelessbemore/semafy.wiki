@@ -17,4 +17,4 @@ Defines the arguments to expect in a callback function passed to [Semaphore](../
 
 **Returns:** *void*
 
-Defined in: [src/semaphore.ts:11](https://github.com/havelessbemore/semafy/blob/c0263a3/src/semaphore.ts#L11)
+Defined in: [src/semaphore.ts:11](https://github.com/havelessbemore/semafy/blob/0d52aa3/src/semaphore.ts#L11)
